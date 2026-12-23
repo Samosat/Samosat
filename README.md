@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @Samosat
-- 👀 I’m interested in programing, math, geografy, physics, history:
+- 👀 I’m interested in programming, math, geography, physics, history:
 - 🌱 I’m currently learning C++, JS
 - 📫 How to reach me gmail - samvelkhach33@gmail.com
 
